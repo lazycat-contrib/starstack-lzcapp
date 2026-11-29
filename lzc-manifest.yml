@@ -78,8 +78,8 @@ application:
         });
 services:
   starstack:
-    # upstream: ghcr.io/ca-x/starstack:v0.2.11
-    image: registry.lazycat.cloud/czyt/ca-x/starstack:cc38dd58a5eb7cb9
+    # upstream: ghcr.io/ca-x/starstack:v0.2.12
+    image: registry.lazycat.cloud/czyt/ca-x/starstack:1d43b3093068428d
     run_as: "10001:10001"
     binds:
       - /lzcapp/var:/data
